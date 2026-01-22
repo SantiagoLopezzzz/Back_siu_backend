@@ -1,0 +1,51 @@
+#*********************************************
+# Crear proyecto nest
+
+nest new back_siu
+
+#*********************************************
+# instalacion de paquetes 
+
+
+npm i sharp --
+npm i express --
+npm i typeorm --
+npm i @nestjs/config --
+npm i @nestjs/typeorm --
+npm i typeorm naming -strestrategies --
+npm i bcryptjs --
+npm i formidable --
+npm i jsonwebtoken --
+npm i deasync uuid --
+
+npm i @types/express --save-dev --
+npm i @types/bcryptjs --save-dev --
+npm i @types/formidable --save-dev --
+npm i @types/jsonwebtoken --save-dev --
+npm i --save-dev @types/uuid
+
+#*********************************************
+# creacion de los modelos 
+#*********************************************
+nest g cl models/departamento --no-spec
+nest g cl models/municipio --no-spec
+
+#*********************************************
+creacion modulo departamento 
+#*********************************************
+nest g mo modulos/privado/departamento
+nest g s modulos/privado/ departamento --no-spec
+nest g co modulos/privado/ departamento --no-spec
+
+#*********************************************
+creacion modulo municipio 
+#*********************************************
+nest g mo modulos/privado/municipio
+nest g s modulos/privado/ municipio --no-spec
+nest g co modulos/privado/ municipio --no-spec
+
+#*********************************************
+se hacen modulos para privado y publico 
+#*********************************************
+ nest g mo modulos/privado
+ nest g mo modulos/public
